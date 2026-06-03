@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitVerse Gym | Premium Fitness Club & Training Center</title>
+    <meta name="description" content="Welcome to FitVerse Gym. Premium dark-themed bodybuilding and fitness club. Offering personal training, zumba, yoga, cardio, custom nutrition plans, and live equipment dashboards.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- HEADER & NAVIGATION -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-red">FIT</span>VERSE
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#interactive" class="nav-link">Calculators</a></li>
+                    <li><a href="#pricing" class="nav-link">Plans</a></li>
+                    <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                    <li><a href="#community" class="nav-link">Arena</a></li>
+                    <li><a href="#status" class="nav-link">Live Status</a></li>
+                    <li><a href="#gallery" class="nav-link">Success Stories</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-ctas">
+                <a href="#free-trial" class="btn btn-outline btn-sm hide-mobile">Free Trial</a>
+                <a href="#pricing" class="btn btn-primary btn-sm">Join Now</a>
+            </div>
+
+            <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section" style="background: linear-gradient(to bottom, rgba(10, 10, 12, 0.4), rgba(10, 10, 12, 0.95)), url('images/hero_bg.png') no-repeat center center/cover;">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge-red">PULSE OF THE UNIVERSE</span>
+                <h1 class="hero-title">SHAPE YOUR <span class="text-gradient">ULTIMATE</span> SELF</h1>
+                <p class="hero-subtitle">FitVerse is not just a gym. It is a premium fitness sanctuary designed to push your limits, build resilience, and unlock your true physical peak with expert coaching and advanced analytics.</p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Join Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#free-trial" class="btn btn-outline btn-lg">Book Free Trial</a>
+                </div>
+            </div>
+
+            <!-- Animated Statistics -->
+            <div class="hero-stats">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Active Members</span>
+                    </div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-id-card-clip"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="20">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Certified Trainers</span>
+                    </div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="95">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT US -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">OUR LEGACY</span>
+                <h2 class="section-title">WHO WE ARE</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Empowering Lives Since 2016</h3>
+                    <p>At FitVerse, we believe that fitness is a lifelong journey of self-mastery. We provide a state-of-the-art facility loaded with professional strength equipment, dedicated cardio zones, and functional areas to give you a comprehensive workout environment.</p>
+                    
+                    <div class="why-choose-us">
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                            <div class="why-info">
+                                <h4>Elite Equipment Showcase</h4>
+                                <p>Train with industry-leading brands like Hammer Strength, Eleiko, and Life Fitness.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fa-solid fa-user-shield"></i></div>
+                            <div class="why-info">
+                                <h4>Premium & Safe Environment</h4>
+                                <p>Cleanliness, security, and air-filtration systems built for elite performance standards.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="why-info">
+                                <h4>Olympic Standard Mentoring</h4>
+                                <p>Work hand-in-hand with coaches holding national powerlifting and nutrition certifications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-gallery">
+                    <div class="gallery-showcase glass-card">
+                        <div class="showcase-main">
+                            <img src="images/hero_bg.png" alt="Gym Interior Showcase" id="aboutShowcaseImg">
+                            <div class="showcase-caption">Main Gym Floor</div>
+                        </div>
+                        <div class="showcase-thumbs">
+                            <div class="thumb active" onclick="changeShowcase('images/hero_bg.png', 'Main Gym Floor')">
+                                <i class="fa-solid fa-dumbbell"></i> Strength Room
+                            </div>
+                            <div class="thumb" onclick="changeShowcase('images/trainer_1.png', 'Strength Training Zone')">
+                                <i class="fa-solid fa-heart-pulse"></i> Cardio Suite
+                            </div>
+                            <div class="thumb" onclick="changeShowcase('images/trainer_2.png', 'Studio & Yoga Deck')">
+                                <i class="fa-solid fa-spa"></i> Mind-Body Studio
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="services-section section-padding bg-charcoal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">OUR SPECIALTIES</span>
+                <h2 class="section-title">WHAT WE OFFER</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3>Strength Training</h3>
+                    <p>Heavy duty free weights, resistance machines, and professional powerlifting platforms.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Olympic barbells</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Dumbbells up to 150 lbs</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-weight-scale"></i></div>
+                    <h3>Weight Loss Programs</h3>
+                    <p>Structured training cycles designed to accelerate fat burning while preserving lean mass.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> High intensity circuits</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Body composition tracking</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-user-ninja"></i></div>
+                    <h3>Personal Training</h3>
+                    <p>1-on-1 private guidance with customized workout programming and constant motivation.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Biweekly fitness assessments</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Tailored form corrections</li>
+                    </ul>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Cardio Fitness</h3>
+                    <p>Premium treadmills, elliptical trainers, rowing machines, and air bikes with built-in screens.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Connected heart rate monitors</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Interactive screen displays</li>
+                    </ul>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+                    <h3>Yoga</h3>
+                    <p>Realign your body and calm your mind with classic Hatha, Vinyasa, and power yoga sessions.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Certified instructors</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Sound healing inclusions</li>
+                    </ul>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-music"></i></div>
+                    <h3>Zumba</h3>
+                    <p>High energy dance workout sessions combining international music and fitness choreography.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Fun group environment</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Dynamic fat burning</li>
+                    </ul>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-carrot"></i></div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Personalized meal plans built by professional dietitians to complement your heavy training.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Macro breakdowns</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Weekly adjustments</li>
+                    </ul>
+                </div>
+                <!-- Service 8 -->
+                <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa-solid fa-person-running"></i></div>
+                    <h3>Functional Training</h3>
+                    <p>Kettlebells, battle ropes, medicine balls, and plyo boxes for dynamic real-world athletic movement.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Boost core stability</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Enhance agility and speed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SECTION (CALCULATORS & SIMULATORS) -->
+    <section id="interactive" class="interactive-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">FITNESS LAB</span>
+                <h2 class="section-title">INTERACTIVE TOOLS</h2>
+                <p class="section-intro">Use our calculators and simulators to construct a tailored picture of your athletic path.</p>
+                <div class="header-bar"></div>
+            </div>
+
+            <!-- TAB CONTROLS -->
+            <div class="interactive-tabs-container">
+                <div class="interactive-tabs">
+                    <button class="tab-btn active" data-tab="bmi-tab"><i class="fa-solid fa-calculator"></i> BMI Calc</button>
+                    <button class="tab-btn" data-tab="quiz-tab"><i class="fa-solid fa-clipboard-question"></i> Personality Quiz</button>
+                    <button class="tab-btn" data-tab="cost-tab"><i class="fa-solid fa-indian-rupee-sign"></i> Cost Calc</button>
+                    <button class="tab-btn" data-tab="goal-tab"><i class="fa-solid fa-chart-line"></i> Goal Simulator</button>
+                </div>
+            </div>
+
+            <!-- TAB CONTENT PANELS -->
+            <div class="tab-content-wrapper">
+                
+                <!-- 4. BMI CALCULATOR TAB -->
+                <div class="tab-panel active" id="bmi-tab">
+                    <div class="interactive-grid">
+                        <div class="interactive-inputs glass-card">
+                            <h3>Check Your BMI Score</h3>
+                            <p>Calculate your Body Mass Index quickly and get personalized recommendations.</p>
+                            <form id="bmiForm" class="interactive-form">
+                                <div class="form-group">
+                                    <label for="bmiHeight">Height (cm)</label>
+                                    <input type="number" id="bmiHeight" placeholder="e.g. 175" required min="100" max="250">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bmiWeight">Weight (kg)</label>
+                                    <input type="number" id="bmiWeight" placeholder="e.g. 70" required min="30" max="300">
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Calculate BMI</button>
+                            </form>
+                        </div>
+                        <div class="interactive-results glass-card" id="bmiResults">
+                            <div class="result-placeholder">
+                                <i class="fa-solid fa-calculator-simple placeholder-icon"></i>
+                                <p>Enter your measurements to get your result.</p>
+                            </div>
+                            <div class="result-content hidden">
+                                <div class="bmi-score-badge">
+                                    <span class="label">Your BMI Score</span>
+                                    <span class="value" id="bmiValue">22.4</span>
+                                </div>
+                                <div class="bmi-status" id="bmiStatusText">Normal Weight</div>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" id="bmiProgress"></div>
+                                    </div>
+                                    <div class="progress-labels">
+                                        <span>Underweight</span>
+                                        <span>Normal</span>
+                                        <span>Overweight</span>
+                                        <span>Obese</span>
+                                    </div>
+                                </div>
+                                <div class="bmi-recommendations">
+                                    <h4><i class="fa-solid fa-dumbbell"></i> Workout Plan:</h4>
+                                    <p id="bmiWorkoutRec">Strength training 3x/week and mild cardio.</p>
+                                    <h4><i class="fa-solid fa-utensils"></i> Diet Strategy:</h4>
+                                    <p id="bmiDietRec">Maintain caloric maintenance with 1.6g protein per kg of bodyweight.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. FITNESS PERSONALITY QUIZ TAB -->
+                <div class="tab-panel" id="quiz-tab">
+                    <div class="interactive-grid">
+                        <div class="interactive-inputs glass-card">
+                            <h3>Fitness Quiz</h3>
+                            <p>Discover your gym style and receive membership recommendations in 4 steps.</p>
+                            
+                            <form id="quizForm" class="interactive-form">
+                                <!-- Quiz Step 1 -->
+                                <div class="quiz-step active" data-step="1">
+                                    <h4>Step 1: What is your primary fitness goal?</h4>
+                                    <div class="quiz-options">
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizGoal" value="muscle" checked>
+                                            <span class="option-box">
+                                                <i class="fa-solid fa-dumbbell"></i> Build Muscle & Power
+                                            </span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizGoal" value="fatloss">
+                                            <span class="option-box">
+                                                <i class="fa-solid fa-fire"></i> Lose Fat & Tone Body
+                                            </span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizGoal" value="endurance">
+                                            <span class="option-box">
+                                                <i class="fa-solid fa-heart-pulse"></i> Improve Cardio & Stamina
+                                            </span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizGoal" value="flexibility">
+                                            <span class="option-box">
+                                                <i class="fa-solid fa-spa"></i> Better Flexibility & Balance
+                                            </span>
+                                        </label>
+                                    </div>
+                                    <div class="quiz-navigation">
+                                        <button type="button" class="btn btn-primary next-step">Next Step</button>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz Step 2 -->
+                                <div class="quiz-step" data-step="2">
+                                    <h4>Step 2: What is your experience level?</h4>
+                                    <div class="quiz-options">
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizExp" value="beginner" checked>
+                                            <span class="option-box">Beginner (First 6 Months)</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizExp" value="intermediate">
+                                            <span class="option-box">Intermediate (1-3 Years)</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizExp" value="advanced">
+                                            <span class="option-box">Advanced (3+ Years or Athlete)</span>
+                                        </label>
+                                    </div>
+                                    <div class="quiz-navigation">
+                                        <button type="button" class="btn btn-outline prev-step">Back</button>
+                                        <button type="button" class="btn btn-primary next-step">Next Step</button>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz Step 3 -->
+                                <div class="quiz-step" data-step="3">
+                                    <h4>Step 3: What is your workout preference?</h4>
+                                    <div class="quiz-options">
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizPref" value="solo" checked>
+                                            <span class="option-box"><i class="fa-solid fa-user"></i> Solo Workouts</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizPref" value="coach">
+                                            <span class="option-box"><i class="fa-solid fa-user-ninja"></i> Personal Coaching</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizPref" value="group">
+                                            <span class="option-box"><i class="fa-solid fa-users"></i> Group Classes</span>
+                                        </label>
+                                    </div>
+                                    <div class="quiz-navigation">
+                                        <button type="button" class="btn btn-outline prev-step">Back</button>
+                                        <button type="button" class="btn btn-primary next-step">Next Step</button>
+                                    </div>
+                                </div>
+
+                                <!-- Quiz Step 4 -->
+                                <div class="quiz-step" data-step="4">
+                                    <h4>Step 4: How many days a week can you train?</h4>
+                                    <div class="quiz-options">
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizDays" value="1-2" checked>
+                                            <span class="option-box">1 - 2 Days</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizDays" value="3-4">
+                                            <span class="option-box">3 - 4 Days</span>
+                                        </label>
+                                        <label class="quiz-option">
+                                            <input type="radio" name="quizDays" value="5+">
+                                            <span class="option-box">5 - 7 Days</span>
+                                        </label>
+                                    </div>
+                                    <div class="quiz-navigation">
+                                        <button type="button" class="btn btn-outline prev-step">Back</button>
+                                        <button type="submit" class="btn btn-primary">Generate Profile</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="interactive-results glass-card" id="quizResults">
+                            <div class="result-placeholder">
+                                <i class="fa-solid fa-clipboard-list placeholder-icon"></i>
+                                <p>Submit the quiz to build your fitness profile.</p>
+                            </div>
+                            <div class="result-content hidden">
+                                <h3>Your Fitness Profile</h3>
+                                <div class="profile-card">
+                                    <div class="profile-detail">
+                                        <span class="label">Workout Style:</span>
+                                        <span class="value" id="profileStyle">Heavy Strength Focus</span>
+                                    </div>
+                                    <div class="profile-detail">
+                                        <span class="label">Weekly Schedule:</span>
+                                        <span class="value" id="profileDays">4 Days Split</span>
+                                    </div>
+                                    <div class="profile-detail">
+                                        <span class="label">Suggested Membership:</span>
+                                        <span class="value text-red" id="profileMembership">Standard Club Membership</span>
+                                    </div>
+                                </div>
+                                <div class="profile-advice mt-3">
+                                    <h4>Goal Action Guide:</h4>
+                                    <p id="profileAdviceText">You have a muscle-building focus. We advise sticking to progressive overload, aiming for 8-12 reps per set, and utilizing standard free-weight setups alongside a dedicated coach to master initial movements.</p>
+                                    <a href="#pricing" class="btn btn-primary btn-sm btn-block mt-3">Claim Suggested Membership</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. MEMBERSHIP COST CALCULATOR TAB -->
+                <div class="tab-panel" id="cost-tab">
+                    <div class="interactive-grid">
+                        <div class="interactive-inputs glass-card">
+                            <h3>Cost Calculator</h3>
+                            <p>Build your customized contract details and calculate the exact cost breakdown.</p>
+                            <form id="costForm" class="interactive-form">
+                                <div class="form-group">
+                                    <label for="durationSelect">Membership Duration</label>
+                                    <select id="durationSelect" class="form-control">
+                                        <option value="1">1 Month Plan (₹2,500/mo)</option>
+                                        <option value="3">3 Months Plan (₹2,200/mo)</option>
+                                        <option value="6">6 Months Plan (₹2,000/mo)</option>
+                                        <option value="12" selected>12 Months Plan (₹1,500/mo)</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="checkbox-group mt-3">
+                                    <label class="checkbox-container">
+                                        <input type="checkbox" id="addCoach" checked>
+                                        <span class="checkmark"></span>
+                                        Personal Trainer Add-on (+₹3,000/mo)
+                                    </label>
+                                    <label class="checkbox-container mt-2">
+                                        <input type="checkbox" id="addDiet">
+                                        <span class="checkmark"></span>
+                                        Customized Diet & Nutrition Plan (+₹1,000/mo)
+                                    </label>
+                                </div>
+                                
+                                <div class="discount-container mt-3">
+                                    <label for="promoCode">Promo Code</label>
+                                    <div class="input-with-btn">
+                                        <input type="text" id="promoCode" placeholder="Try FITVERSE10" class="form-control">
+                                        <button type="button" class="btn btn-secondary" id="applyPromoBtn">Apply</button>
+                                    </div>
+                                    <span id="promoFeedback" class="feedback-msg"></span>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="interactive-results glass-card" id="costResults">
+                            <div class="invoice-container">
+                                <h3>Invoice Breakdown</h3>
+                                <div class="invoice-line">
+                                    <span>Base membership fee:</span>
+                                    <span id="invoiceBase">₹18,000.00</span>
+                                </div>
+                                <div class="invoice-line">
+                                    <span>Personal trainer add-on:</span>
+                                    <span id="invoiceCoach">₹36,000.00</span>
+                                </div>
+                                <div class="invoice-line">
+                                    <span>Diet/nutrition programming:</span>
+                                    <span id="invoiceDiet">₹0.00</span>
+                                </div>
+                                <div class="invoice-line text-red" id="invoicePromoLine" style="display:none;">
+                                    <span>Promo Discount (10%):</span>
+                                    <span id="invoicePromoAmount">-₹5,400.00</span>
+                                </div>
+                                <div class="invoice-divider"></div>
+                                <div class="invoice-line invoice-total">
+                                    <span>Final Total:</span>
+                                    <span id="invoiceTotal" class="text-red">₹48,600.00</span>
+                                </div>
+                                <div class="invoice-saving-badge" id="savingsBadge">
+                                    <span>Saving ₹12,000 over the 1 Month rate</span>
+                                </div>
+                                <a href="#free-trial" class="btn btn-primary btn-block mt-3">Proceed to Checkout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. GOAL ACHIEVEMENT SIMULATOR TAB -->
+                <div class="tab-panel" id="goal-tab">
+                    <div class="interactive-grid">
+                        <div class="interactive-inputs glass-card">
+                            <h3>Goal Simulator</h3>
+                            <p>Predict your weight management timeline and schedule workout goals.</p>
+                            <form id="goalForm" class="interactive-form">
+                                <div class="form-group">
+                                    <label for="goalCurrent">Current Weight (kg)</label>
+                                    <input type="number" id="goalCurrent" placeholder="e.g. 85" required min="30" max="250">
+                                </div>
+                                <div class="form-group">
+                                    <label for="goalTarget">Target Weight (kg)</label>
+                                    <input type="number" id="goalTarget" placeholder="e.g. 75" required min="30" max="250">
+                                </div>
+                                <div class="form-group">
+                                    <label for="goalDays">Weekly Workout Days</label>
+                                    <select id="goalDays" class="form-control">
+                                        <option value="2">2 Days per week</option>
+                                        <option value="3" selected>3 Days per week</option>
+                                        <option value="4">4 Days per week</option>
+                                        <option value="5">5 Days per week</option>
+                                        <option value="6">6 Days per week</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Simulate Timeline</button>
+                            </form>
+                        </div>
+                        <div class="interactive-results glass-card" id="goalResults">
+                            <div class="result-placeholder">
+                                <i class="fa-solid fa-chart-line-up placeholder-icon"></i>
+                                <p>Set your target weights to model your progression.</p>
+                            </div>
+                            <div class="result-content hidden">
+                                <h3>Goal Prediction Result</h3>
+                                <div class="prediction-timeline">
+                                    <div class="timeline-metric">
+                                        <span class="value" id="timelineWeeks">10 Weeks</span>
+                                        <span class="label">Estimated Timeline</span>
+                                    </div>
+                                    <div class="timeline-metric">
+                                        <span class="value" id="timelineRate">1.0 kg</span>
+                                        <span class="label">Expected Progress / Week</span>
+                                    </div>
+                                </div>
+                                <div class="progress-milestones mt-4">
+                                    <h4>Milestone Forecast:</h4>
+                                    <ul class="milestone-list">
+                                        <li>
+                                            <span class="bullet"><i class="fa-solid fa-circle-check text-red"></i></span>
+                                            <span class="text">Month 1: <strong id="milestoneM1">81 kg</strong> (Initial adaption)</span>
+                                        </li>
+                                        <li>
+                                            <span class="bullet"><i class="fa-solid fa-circle-check text-red"></i></span>
+                                            <span class="text">Month 2: <strong id="milestoneM2">77 kg</strong> (Metabolic acceleration)</span>
+                                        </li>
+                                        <li>
+                                            <span class="bullet"><i class="fa-solid fa-bullseye text-red"></i></span>
+                                            <span class="text">Target Met: <strong id="milestoneTarget">75 kg</strong> (Goal preservation)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="simulator-advice mt-3">
+                                    <i class="fa-solid fa-triangle-exclamation text-yellow"></i> Note: This prediction assumes moderate calorie control and high adherence.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MEMBERSHIP PLANS -->
+    <section id="pricing" class="pricing-section section-padding bg-charcoal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">PRICING PLANS</span>
+                <h2 class="section-title">CHOOSE YOUR MEMBERSHIP</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Card -->
+                <div class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>Basic Plan</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">1,499</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Gym floor access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Standard equipment range</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Free locker usage</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Group exercise classes</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Personal training</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Nutrition coaching</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="#free-trial" class="btn btn-outline btn-block">Join Now</a>
+                    </div>
+                </div>
+
+                <!-- Standard Card (Recommended) -->
+                <div class="pricing-card glass-card recommended">
+                    <div class="recommended-badge">Best Value</div>
+                    <div class="pricing-header">
+                        <h3>Standard Plan</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">2,499</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check"></i> 24/7 Gym floor access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Open equipment range</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Group exercise classes</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Free locker & shower access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> 1 Free assessment/month</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Private coaching</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="#free-trial" class="btn btn-primary btn-block">Join Standard</a>
+                    </div>
+                </div>
+
+                <!-- Premium Card -->
+                <div class="pricing-card glass-card">
+                    <div class="pricing-header">
+                        <h3>VIP Premium</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">4,499</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check"></i> 24/7 VIP Gym access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> All equipment access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Unlimited group fitness</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Weekly personal coaching</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Nutrition & Diet plans</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Guest pass availability</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="#free-trial" class="btn btn-outline btn-block">Go Premium</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. TRAINER PROFILES -->
+    <section id="trainers" class="trainers-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">ELITE COACHES</span>
+                <h2 class="section-title">MEET THE LEADERS</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card glass-card">
+                    <div class="trainer-img-wrapper">
+                        <img src="images/trainer_1.png" alt="Trainer Marcus Sterling">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Marcus Sterling</h3>
+                        <span class="specialization">Strength & Powerlifting</span>
+                        <div class="trainer-meta">
+                            <span><i class="fa-solid fa-graduation-cap"></i> NASM-PES, CSCS</span>
+                            <span><i class="fa-solid fa-clock"></i> 8 Years Exp</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-block book-trainer-btn" data-trainer="Marcus Sterling">Book Marcus</button>
+                    </div>
+                </div>
+                <!-- Trainer 2 -->
+                <div class="trainer-card glass-card">
+                    <div class="trainer-img-wrapper">
+                        <img src="images/trainer_2.png" alt="Trainer Sarah Jenkins">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sarah Jenkins</h3>
+                        <span class="specialization">Mobility & Yoga Vinyasa</span>
+                        <div class="trainer-meta">
+                            <span><i class="fa-solid fa-graduation-cap"></i> RYT-500, FMS Cert</span>
+                            <span><i class="fa-solid fa-clock"></i> 6 Years Exp</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-block book-trainer-btn" data-trainer="Sarah Jenkins">Book Sarah</button>
+                    </div>
+                </div>
+                <!-- Trainer 3 -->
+                <div class="trainer-card glass-card">
+                    <div class="trainer-img-wrapper">
+                        <img src="images/trainer_3.png" alt="Trainer David Vance">
+                    </div>
+                    <div class="trainer-info">
+                        <h3>David Vance</h3>
+                        <span class="specialization">Fat Loss & Conditioning</span>
+                        <div class="trainer-meta">
+                            <span><i class="fa-solid fa-graduation-cap"></i> ACE-PT, CNC Nutrition</span>
+                            <span><i class="fa-solid fa-clock"></i> 10 Years Exp</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm btn-block book-trainer-btn" data-trainer="David Vance">Book David</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. TRAINER BOOKING SYSTEM MODAL -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" id="closeBooking">&times;</span>
+            <div class="booking-header">
+                <h3><i class="fa-solid fa-calendar-check text-red"></i> Book Trainer Session</h3>
+                <p>Reserve a private session with our elite fitness trainers.</p>
+            </div>
+            <form id="trainerBookingForm" class="booking-form">
+                <div class="form-group">
+                    <label for="bookName">Your Name</label>
+                    <input type="text" id="bookName" class="form-control" required placeholder="e.g. John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="bookPhone">Phone Number</label>
+                    <input type="tel" id="bookPhone" class="form-control" required placeholder="e.g. 555-0199">
+                </div>
+                <div class="form-group">
+                    <label for="bookTrainer">Select Trainer</label>
+                    <select id="bookTrainer" class="form-control" required>
+                        <option value="Marcus Sterling">Marcus Sterling (Strength)</option>
+                        <option value="Sarah Jenkins">Sarah Jenkins (Yoga/Mobility)</option>
+                        <option value="David Vance">David Vance (Fat Loss/Nutrition)</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group col-6">
+                        <label for="bookDate">Date</label>
+                        <input type="date" id="bookDate" class="form-control" required>
+                    </div>
+                    <div class="form-group col-6">
+                        <label for="bookTime">Time Slot</label>
+                        <select id="bookTime" class="form-control" required>
+                            <option value="08:00 AM">08:00 AM</option>
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="02:00 PM">02:00 PM</option>
+                            <option value="05:00 PM">05:00 PM</option>
+                            <option value="07:00 PM">07:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+            </form>
+            
+            <div id="bookingConfirmationCard" class="booking-confirmation-card hidden mt-3">
+                <div class="confirm-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h4>Session Confirmed!</h4>
+                <p>Hello <strong id="confirmClientName">John</strong>, your workout session with <strong id="confirmTrainerName">Marcus</strong> has been booked successfully.</p>
+                <div class="confirm-details">
+                    <div><i class="fa-solid fa-calendar"></i> <span id="confirmDate">June 20, 2026</span></div>
+                    <div><i class="fa-solid fa-clock"></i> <span id="confirmTime">10:00 AM</span></div>
+                </div>
+                <p class="text-secondary small mt-2">A reminder code has been sent. Bring your gym outfit!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 11. FREE TRIAL REGISTRATION -->
+    <section id="free-trial" class="free-trial-section section-padding bg-charcoal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">GET STARTED</span>
+                <h2 class="section-title">CLAIM 7-DAY FREE TRIAL</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="trial-grid">
+                <div class="trial-form-container glass-card">
+                    <h3>Register For Free Pass</h3>
+                    <p>Enter your details and instantly receive a digital entry pass for a 7-day run at FitVerse.</p>
+                    <form id="freeTrialForm" class="trial-form">
+                        <div class="form-group">
+                            <label for="trialName">Full Name</label>
+                            <input type="text" id="trialName" placeholder="John Doe" required class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="trialEmail">Email Address</label>
+                            <input type="email" id="trialEmail" placeholder="johndoe@gmail.com" required class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="trialPhone">Phone Number</label>
+                            <input type="tel" id="trialPhone" placeholder="e.g. 555-0123" required class="form-control">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Generate Trial Pass</button>
+                    </form>
+                </div>
+
+                <div class="trial-pass-display glass-card" id="trialPassCard">
+                    <!-- Default placeholder state -->
+                    <div class="pass-placeholder">
+                        <i class="fa-solid fa-qrcode placeholder-icon"></i>
+                        <h4>Pass Generator</h4>
+                        <p>Fill out the form to generate your digital membership QR pass.</p>
+                    </div>
+                    
+                    <!-- Generated card state (initially hidden) -->
+                    <div class="generated-pass hidden">
+                        <div class="pass-header">
+                            <div class="pass-brand"><span class="text-red">FIT</span>VERSE</div>
+                            <span class="pass-badge">7-DAY PASS</span>
+                        </div>
+                        <div class="pass-body">
+                            <h4 id="passMemberName">John Doe</h4>
+                            <p class="pass-meta">ID: <span id="passID" class="text-red">FV-87948-26</span></p>
+                            
+                            <!-- Custom QR Code SVG structure -->
+                            <div class="qr-code-wrapper">
+                                <div class="qr-code-mock">
+                                    <!-- Embedded dynamic SVG styled QR code -->
+                                    <svg viewBox="0 0 100 100" width="120" height="120" class="qr-svg">
+                                        <path d="M10,10 h25 v5 h-20 v20 h-5 Z" fill="#ff2a3b"/>
+                                        <path d="M65,10 h25 v25 h-5 v-20 h-20 Z" fill="#ff2a3b"/>
+                                        <path d="M10,65 v25 h25 v-5 h-20 v-20 Z" fill="#ff2a3b"/>
+                                        <path d="M90,65 v25 h-25 v-5 h-20 v-20 h5 Z" fill="#ff2a3b" class="hidden-qr-path"/>
+                                        <path d="M65,90 h25 v-25 h-5 v-20 h-5 v20 h-15 Z" fill="#ff2a3b"/>
+                                        
+                                        <!-- Core QR code matrix squares -->
+                                        <rect x="20" y="20" width="15" height="15" fill="#fff"/>
+                                        <rect x="25" y="25" width="5" height="5" fill="#121218"/>
+                                        <rect x="65" y="20" width="15" height="15" fill="#fff"/>
+                                        <rect x="70" y="25" width="5" height="5" fill="#121218"/>
+                                        <rect x="20" y="65" width="15" height="15" fill="#fff"/>
+                                        <rect x="25" y="70" width="5" height="5" fill="#121218"/>
+                                        
+                                        <!-- Random QR blocks -->
+                                        <rect x="45" y="20" width="5" height="5" fill="#ff2a3b"/>
+                                        <rect x="50" y="30" width="5" height="10" fill="#fff"/>
+                                        <rect x="40" y="45" width="10" height="5" fill="#ff2a3b"/>
+                                        <rect x="60" y="45" width="5" height="15" fill="#fff"/>
+                                        <rect x="45" y="60" width="15" height="5" fill="#ff2a3b"/>
+                                        <rect x="45" y="75" width="5" height="10" fill="#fff"/>
+                                        <rect x="70" y="55" width="10" height="5" fill="#fff"/>
+                                        <rect x="75" y="70" width="5" height="15" fill="#ff2a3b"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <p class="pass-instruction">Show QR code at the reception desk to activate.</p>
+                        </div>
+                        <div class="pass-footer">
+                            <span>Valid Until: <strong id="passExpiry">June 09, 2026</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. CHALLENGE ARENA -->
+    <section id="community" class="challenge-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">CHALLENGE ARENA</span>
+                <h2 class="section-title">MONTHLY MISSIONS</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="challenge-grid">
+                <!-- Challenge card list -->
+                <div class="challenges-list">
+                    <!-- Challenge 1 -->
+                    <div class="challenge-card glass-card active-challenge">
+                        <div class="challenge-header">
+                            <span class="status-label">ACTIVE</span>
+                            <span class="xp-gain">+500 XP</span>
+                        </div>
+                        <h3>30-Day Fat Loss Challenge</h3>
+                        <p>Incorporate 4 functional sessions and log weight drops. Weekly checkpoints included.</p>
+                        <div class="challenge-progress-details">
+                            <span>Participating: 184 Members</span>
+                            <div class="mini-progress"><div class="fill" style="width: 75%"></div></div>
+                        </div>
+                    </div>
+                    <!-- Challenge 2 -->
+                    <div class="challenge-card glass-card">
+                        <div class="challenge-header">
+                            <span class="status-label upcoming">COMING SOON</span>
+                            <span class="xp-gain">+300 XP</span>
+                        </div>
+                        <h3>Push-Up Challenge (100 daily)</h3>
+                        <p>Complete 100 perfect-form push-ups every single day for 15 consecutive days.</p>
+                        <div class="challenge-progress-details">
+                            <span>Launches: in 3 Days</span>
+                        </div>
+                    </div>
+                    <!-- Challenge 3 -->
+                    <div class="challenge-card glass-card">
+                        <div class="challenge-header">
+                            <span class="status-label upcoming">COMING SOON</span>
+                            <span class="xp-gain">+1000 XP</span>
+                        </div>
+                        <h3>Summer Transformation</h3>
+                        <p>90 days of structured strength builds, nutrition planning, and visual tracking.</p>
+                        <div class="challenge-progress-details">
+                            <span>Launches: July 1st</span>
+                        </div>
+                    </div>
+                    <!-- Challenge 4 -->
+                    <div class="challenge-card glass-card">
+                        <div class="challenge-header">
+                            <span class="status-label active">ACTIVE</span>
+                            <span class="xp-gain">+200 XP</span>
+                        </div>
+                        <h3>10,000 Steps Daily Streak</h3>
+                        <p>Submit wearable device health data showing 10k steps for 21 days straight.</p>
+                        <div class="challenge-progress-details">
+                            <span>Participating: 340 Members</span>
+                            <div class="mini-progress"><div class="fill" style="width: 45%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard Area -->
+                <div class="leaderboard-container glass-card">
+                    <h3>Leaderboard - Top Achievers</h3>
+                    <div class="leaderboard-tabs">
+                        <button class="lead-tab active" onclick="switchLeaderboard('monthly')">Monthly</button>
+                        <button class="lead-tab" onclick="switchLeaderboard('alltime')">All-Time</button>
+                    </div>
+                    <ul class="leaderboard-list" id="leaderboardList">
+                        <!-- Items rendered by JS -->
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 13. ACHIEVEMENT BADGES -->
+            <div class="badges-wrapper mt-5">
+                <div class="section-header text-center">
+                    <h3>Unlocked Member Badges</h3>
+                </div>
+                <div class="badges-grid">
+                    <div class="badge-card glass-card">
+                        <div class="badge-icon"><i class="fa-solid fa-door-open"></i></div>
+                        <h4>First Workout</h4>
+                        <p>Attend your first initial club session.</p>
+                    </div>
+                    <div class="badge-card glass-card">
+                        <div class="badge-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                        <h4>30-Day Streak</h4>
+                        <p>Check in 30 times within 40 days.</p>
+                    </div>
+                    <div class="badge-card glass-card">
+                        <div class="badge-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h4>Cardio Champion</h4>
+                        <p>Complete 10 hours of cardio zones.</p>
+                    </div>
+                    <div class="badge-card glass-card">
+                        <div class="badge-icon"><i class="fa-solid fa-dumbbell text-red"></i></div>
+                        <h4>Strength Master</h4>
+                        <p>Exceed 1.5x bodyweight squat target.</p>
+                    </div>
+                    <div class="badge-card glass-card">
+                        <div class="badge-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                        <h4>Transformation Hero</h4>
+                        <p>Achieve and document target weight.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. HEATMAP & 15. EQUIPMENT STATUS -->
+    <section id="status" class="status-section section-padding bg-charcoal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">LIVE STATUS</span>
+                <h2 class="section-title">GYM CROWD & EQUIPMENT</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="status-grid">
+                <!-- Heatmap Widget -->
+                <div class="heatmap-container glass-card">
+                    <div class="heatmap-header">
+                        <h3>Crowd Heatmap</h3>
+                        <select id="heatmapDay" class="form-control form-control-sm">
+                            <option value="monday">Monday (Weekday)</option>
+                            <option value="wednesday">Wednesday (Midweek)</option>
+                            <option value="saturday">Saturday (Weekend)</option>
+                        </select>
+                    </div>
+                    <p>Plan your session by checking our live occupancy projections.</p>
+                    
+                    <div class="heatmap-chart" id="heatmapChart">
+                        <!-- Rendered by JS -->
+                    </div>
+                    
+                    <div class="heatmap-legend">
+                        <span><span class="color-box base"></span> 0-40% Moderate</span>
+                        <span><span class="color-box moderate"></span> 41-75% Medium</span>
+                        <span><span class="color-box peak"></span> 76-100% Peak</span>
+                    </div>
+                </div>
+
+                <!-- Live Equipment Ticker -->
+                <div class="equipment-dashboard glass-card">
+                    <div class="dashboard-header">
+                        <h3>Live Equipment Status</h3>
+                        <span class="live-pulse">LIVE</span>
+                    </div>
+                    <p>Real-time availability of machines currently active on our floor.</p>
+                    
+                    <div class="equipment-status-list" id="equipmentList">
+                        <!-- Rendered dynamically by JS -->
+                    </div>
+                    
+                    <div class="dashboard-footer small text-secondary">
+                        <i class="fa-solid fa-arrows-rotate fa-spin"></i> Auto-updating state simulations every 4 seconds.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. TRANSFORMATION GALLERY -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">PROOFS OF PERFORMANCE</span>
+                <h2 class="section-title">TRANSFORMATION SHOWN</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="gallery-layout">
+                <!-- Comparison Slider Component -->
+                <div class="comparison-slider-container glass-card">
+                    <div class="comparison-slider" id="imageSlider">
+                        <div class="img background-img">
+                            <img src="images/after.png" alt="After Transformation">
+                            <span class="slider-label after">AFTER (12 Months)</span>
+                        </div>
+                        <div class="img foreground-img" id="sliderForeground">
+                            <img src="images/before.png" alt="Before Transformation">
+                            <span class="slider-label before">BEFORE</span>
+                        </div>
+                        <div class="slider-handle" id="sliderHandle">
+                            <div class="handle-line"></div>
+                            <div class="handle-circle">
+                                <i class="fa-solid fa-left-right"></i>
+                            </div>
+                            <div class="handle-line"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonials Details -->
+                <div class="testimonial-summary-container">
+                    <div class="testimonial-badge"><i class="fa-solid fa-quote-left"></i> Member Review</div>
+                    <h3>"Lost 18kg and found my self-belief"</h3>
+                    <p>“Joining FitVerse transformed my entire routine. The coaches, specifically Marcus, designed a custom routine that kept me injury-free and consistent. The interactive dashboards helped me plan my visits to avoid evening queues. Cannot recommend this club enough!”</p>
+                    <div class="member-profile">
+                        <h4>Christian Davis</h4>
+                        <span>Powerlifting Competitor</span>
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 18. TESTIMONIALS SECTION CAROUSEL -->
+            <div class="testimonials-carousel-wrapper mt-5">
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    <div class="testimonial-slide active">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Superb high-quality club. Equipment is immaculate, and crowd level dashboard works beautifully to coordinate training."</p>
+                        <h5>Sarah K.</h5>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"The coaching team is world class. Helped me recover from knee surgery with tailored rehab workout designs."</p>
+                        <h5>James L.</h5>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Modern aesthetic, dark atmosphere, premium music playlist. Everything about FitVerse motivates you to build."</p>
+                        <h5>Aria M.</h5>
+                    </div>
+                </div>
+                <div class="carousel-dots" id="carouselDots">
+                    <!-- Dots generated by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 19. CONTACT SECTION & 20. MAP -->
+    <section id="contact" class="contact-section section-padding bg-charcoal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2 class="section-title">CONTACT & LOCATION</h2>
+                <div class="header-bar"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info cards & form -->
+                <div class="contact-info-form">
+                    <div class="contact-cards">
+                        <div class="contact-detail-card glass-card">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Phone Support</h4>
+                                <p>+1 (555) 879-VERSE</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-card glass-card">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email Operations</h4>
+                                <p>support@fitversegym.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-card glass-card">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Fitness Arena Address</h4>
+                                <p>448 Core Iron Ave, Metro City</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-card glass-card">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <h4>Operational Hours</h4>
+                                <p>Mon - Fri: 5 AM - 11 PM<br>Sat - Sun: 6 AM - 9 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form id="contactForm" class="contact-form glass-card mt-3">
+                        <h3>Send Us A Message</h3>
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder="Your Full Name" required class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" placeholder="Your Email Address" required class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="4" placeholder="How can we help your fitness path?" required class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <div id="contactFormFeedback" class="feedback-msg mt-2"></div>
+                    </form>
+                </div>
+
+                <!-- Leaflet Dark Map Container -->
+                <div class="map-wrapper glass-card">
+                    <div class="map-title-bar">
+                        <span><i class="fa-solid fa-map-location-dot"></i> Real-time Map Tracker</span>
+                        <span class="badge-red">FITVERSE HQ</span>
+                    </div>
+                    <div id="leafletMap" class="map-container-box"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 22. FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo"><span class="logo-red">FIT</span>VERSE</a>
+                <p>FitVerse Gym offers premium facilities, custom fitness program integrations, and certified specialists to boost performance standards.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Access</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Legacy</a></li>
+                    <li><a href="#services">Specialty Services</a></li>
+                    <li><a href="#interactive">Calculators</a></li>
+                    <li><a href="#pricing">Pricing Plans</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support & Rules</h4>
+                <ul>
+                    <li><a href="#trainers">Meet Leaders</a></li>
+                    <li><a href="#status">Live occupancy</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#">Rules & Regulations</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Join Our Newsletter</h4>
+                <p>Subscribe to receive nutrition updates and training tips directly to your inbox.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required class="form-control">
+                    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <div id="newsletterFeedback" class="feedback-msg mt-2"></div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 FitVerse Gym. All rights reserved. Premium UI developed with precision coding.</p>
+        </div>
+    </footer>
+
+
+    <!-- Main JS Code -->
+    <script src="app.js"></script>
+</body>
+</html>
